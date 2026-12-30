@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist folded newspaper icon -->
+    <group
+        android:scaleX="0.88"
+        android:scaleY="0.88"
+        android:translateX="6.48"
+        android:translateY="6.48">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M24,26 L76,26 C78.2,26 80,27.8 80,30 L80,76 C80,79.3 77.3,82 74,82 L30,82 C26.7,82 24,79.3 24,76 Z" />
+        <path
+            android:fillColor="#E6FFFA"
+            android:pathData="M80,38 L86,38 C87.1,38 88,38.9 88,40 L88,76 C88,79.3 85.3,82 82,82 L74,82 C77.3,82 80,79.3 80,76 Z" />
+        <!-- Headline bar -->
+        <path
+            android:fillColor="#0F766E"
+            android:pathData="M32,36 L72,36 L72,44 L32,44 Z" />
+        <!-- Text columns -->
+        <path
+            android:fillColor="#0F766E"
+            android:fillAlpha="0.45"
+            android:pathData="M32,51 L50,51 L50,54.5 L32,54.5 Z M32,59 L50,59 L50,62.5 L32,62.5 Z M32,67 L46,67 L46,70.5 L32,70.5 Z" />
+        <path
+            android:fillColor="#0F766E"
+            android:fillAlpha="0.3"
+            android:pathData="M55,51 L72,51 L72,70.5 L55,70.5 Z" />
+    </group>
+</vector>

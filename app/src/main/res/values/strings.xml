@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">আমার দেশ</string>
+    <string name="tabs">Tabs</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="add_bookmark">Add bookmark</string>
+    <string name="bookmark_name_hint">Bookmark name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="fullscreen">Full screen</string>
+    <string name="reader_style">Style</string>
+    <string name="no_bookmarks">No bookmarks yet</string>
+    <string name="bookmark_saved">Bookmark saved</string>
+</resources>
